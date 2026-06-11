@@ -1,0 +1,17 @@
+processed=13
+missing_original=0
+method=rendered-original diff, dark boxes plus red boxes, top rendered image keeps defect names
+
+EL误检_虚焊_1249.png	boxes=7	red_components=1	dark_components=7	EL误检_虚焊_1249_top_rendered_bottom_yolo.png
+EL误检_虚焊_1274.png	boxes=14	red_components=1	dark_components=14	EL误检_虚焊_1274_top_rendered_bottom_yolo.png
+EL误检_虚焊_1467.png	boxes=12	red_components=1	dark_components=12	EL误检_虚焊_1467_top_rendered_bottom_yolo.png
+EL误检_虚焊_1509.png	boxes=3	red_components=1	dark_components=3	EL误检_虚焊_1509_top_rendered_bottom_yolo.png
+EL误检_虚焊_1606.png	boxes=4	red_components=1	dark_components=4	EL误检_虚焊_1606_top_rendered_bottom_yolo.png
+EL误检_虚焊_1608.png	boxes=7	red_components=1	dark_components=7	EL误检_虚焊_1608_top_rendered_bottom_yolo.png
+EL误检_虚焊_1831.png	boxes=5	red_components=1	dark_components=5	EL误检_虚焊_1831_top_rendered_bottom_yolo.png
+EL误检_虚焊_236.png	boxes=22	red_components=1	dark_components=22	EL误检_虚焊_236_top_rendered_bottom_yolo.png
+EL误检_虚焊_2591.png	boxes=10	red_components=1	dark_components=10	EL误检_虚焊_2591_top_rendered_bottom_yolo.png
+EL误检_虚焊_2633.png	boxes=7	red_components=1	dark_components=7	EL误检_虚焊_2633_top_rendered_bottom_yolo.png
+EL误检_虚焊_747.png	boxes=7	red_components=1	dark_components=7	EL误检_虚焊_747_top_rendered_bottom_yolo.png
+EL误检_虚焊_817.png	boxes=4	red_components=1	dark_components=4	EL误检_虚焊_817_top_rendered_bottom_yolo.png
+EL误检_虚焊_905.png	boxes=5	red_components=1	dark_components=5	EL误检_虚焊_905_top_rendered_bottom_yolo.png
